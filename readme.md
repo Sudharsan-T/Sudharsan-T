@@ -3,7 +3,7 @@
 backend-focused developer working with **Python**.
 i build APIs, backend systems, and data-driven services that are meant to run in production.
   
-[discord](https://discord.gg/tuMM34T6) · [twitter](https://x.com/Dharsant7) · [linkedin](https://www.linkedin.com/in/sudharsan12/)
+[discord](https://discord.gg/tuMM34T6) · [twitter](https://x.com/rookiie7) · [linkedin](https://www.linkedin.com/in/sudharsan12/)
 
 wants to work with me or have a career opportunity mail me at sudharsant44@gmail.com
 
